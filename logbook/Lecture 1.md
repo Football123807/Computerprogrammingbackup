@@ -1,5 +1,3 @@
- 
-
 What is a program?  
 
 a set of instructions  
