@@ -1,0 +1,14 @@
+    # Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Python virtual environments
+venv/
+__pycache__/
+
+# Large files or folders
+*.csv
+*.zip
