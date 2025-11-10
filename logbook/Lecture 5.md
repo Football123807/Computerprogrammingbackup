@@ -31,12 +31,12 @@ But there comes a point where this is not worthwhile considering the effort in p
 
 Hence the infamous 'Blue Screen of Death' and similar fallbacks. 
 
-Preventing bugs
+## Preventing bugs
 
     • Code Reviews which is when a code is reviewed by another developer. This is managed in Git, using branches.  This is known as a pull request.
     • Pair Programming. Two devs use one keyboard, mouse etc and program, together. This is sometimes part of "Extreme Programming" or XP. 
 
-Quick fixes
+## Quick fixes
 
 Sometimes a fix for a bug is obvious. Often there is more than one way to achieve the fix:
     • A properly engineered ,long term fix.

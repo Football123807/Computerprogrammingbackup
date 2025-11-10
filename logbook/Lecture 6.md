@@ -1,4 +1,4 @@
-Package, Dependencies and Extensions
+# Package, Dependencies and Extensions
 
 
 Python has a small core of features that we can use for most application but they are low-level and not specific to an application which can be added on to so they are specific to needs of a specific application. 
@@ -7,7 +7,7 @@ Python has a small core of features that we can use for most application but the
 When we look in the standard library we can see maths, random numbers, web development, networking, encryption etc. They are quite low-level and general.
 
 
-PyPi
+## PyPi
 
 PyPi lists many packages which are developed by the Python community. They are not part of Python Installation. They tend to be more specialised, sophisticated and aimed at a specific application. Some of them can be looking at part of Python Standard Library and building on top of it. Some of the packages on PyPi include:
     • tabulate- takes a list or dictionary and displays it as a neat table. 
