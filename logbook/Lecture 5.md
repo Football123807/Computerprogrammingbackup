@@ -1,4 +1,4 @@
-Bugs 
+# Bugs 
 
 Programs have bugs. It is impossible to demonstrate that even the very simplest program doesn't have a bug in it. The best we can do is build up confidence that a program, works most of the time. 
 
@@ -10,13 +10,12 @@ They can lead to a range of issues, from minor glitches to major system failures
 
 There are two types of errors in programming:
 
-Syntax errors which is when the program does not follow the rules of the language
-Logic(semantic) errors are when the program runs but does not do what you intended. 
+•  Syntax errors which is when the program does not follow the rules of the language
+• Logic(semantic) errors are when the program runs but does not do what you intended. 
 
 Logic errors neatly break down into two possibilities:
 
     • The program doesn't do what was intended. This is more problematic than the latter.
-
     • The program does do what we intend, but this is not what it should be doing. This is not really the programmer's fault. 
 
 There are two ways in which bugs can show itselves:

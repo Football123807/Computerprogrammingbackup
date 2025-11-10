@@ -1,36 +1,23 @@
 What does a programmer do? 
 
- 
-
 Or as it called nowadays, a developer. 
-
- 
-
 Writes working computer code. 
-
- 
-
- 
 
 What skills does a developer need? 
 
  
 
-Programming, and efficient use of a particular toolset.  
+•Programming, and efficient use of a particular toolset.  
 
-Problem-solving skills 
+•solving skills 
 
-Teamwork and communication skills  
+•Teamwork and communication skills (which implies VCS and CSCW tools) 
 
-(which implies VCS and CSCW tools) 
+•Virtual Control Systems 
 
- 
+•Computer Supported Collaborative Working  
 
-Virtual Control Systems 
-
-Computer Supported Collaborative Working  
-
-Familiarity with standard tools 
+•Familiarity with standard tools 
 
  
 
@@ -40,41 +27,41 @@ Tools are very personal. It is important to use the "best" tools.
 
 What you choose to use depends on: 
 
-Availability/Cost 
+•Availability/Cost 
 
-Experience 
+•Experience 
 
-Bigger Picture/Ecosystems 
+•Bigger Picture/Ecosystems 
 
-Suitability 
+•Suitability 
 
-Personal preferences 
+•Personal preferences 
 
-Beliefs 
+•Beliefs 
 
  
 
 Any tool(OS or IDE ,etc) will be highly customisable.  
 
-Just for Preferences 
+•Just for Preferences 
 
-Individuality 
+•Individuality 
 
-Eyesight 
+•Eyesight 
 
-RSI/Other special needs 
+•RSI/Other special needs 
 
  
 
 That said, everyone should be use certain tools, if necessary. 
 
-Basic Windows File Management 
+• Basic Windows File Management 
 
-Basic Linux/Mac File Management 
+• Basic Linux/Mac File Management 
 
-Command-line Git 
+• Command-line Git 
 
-Basic Text Editors( Notepad, vi) 
+• Basic Text Editors( Notepad, vi) 
 
  
 
@@ -100,11 +87,8 @@ Most likely the day starts with a Standup.
 
 At this(time-boxed) meeting, all the Devs report on their current work: 
 
- 
-
-What I did yesterday 
-
-What I plan to do today. 
+• What I did yesterday 
+• What I plan to do today. 
 
  
 

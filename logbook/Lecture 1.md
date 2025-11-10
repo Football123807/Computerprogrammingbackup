@@ -1,18 +1,18 @@
-What is a program?  
+# What is a program?  
 
-a set of instructions  
+•a set of instructions  
 
-expresses how to solve a problem  
+•expresses how to solve a problem  
 
-written in a specialised language  
+•written in a specialised language  
 
-that can be executed by a computer  
+•that can be executed by a computer  
 
-and read, and understood, by other programmers.   
+•and read, and understood, by other programmers.   
 
   
 
-The Three Components   
+## The Three Components   
 
   
 
