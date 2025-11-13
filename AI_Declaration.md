@@ -1,7 +1,5 @@
 # AI Declaration
 
-_Delete this text, and include here notes on how you have used AI in this
-work. Remember that using AI is entirely allowed, provided you are honest
-and open about it._
+I have used AI to help me write code in  03 more first programs, 04 making tables, 05 off the happy path, 06 using functions, 07 data structures and 08 file wrangling. 
 
 
