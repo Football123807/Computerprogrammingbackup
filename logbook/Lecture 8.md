@@ -1,8 +1,8 @@
 # AI and Elephants 
 
-    • Copilot is an AI pair programmer that suggests code, comments and texts inside your editor. 
-    • Copilot completes lines, can generate texts, treat suggestions like an initial draft to review.
-    • Clear docstrings, type hints and descriptive comments improve suggestion quality. 
+    • Copilot is an AI tool that helps you write code, comments, and tests directly in your editor
+    • It can complete lines, generate tests, and provide suggestions that you review and refine
+    • Clear docstrings, type hints, and descriptive comments improve the quality of its suggestions. 
     • Completes lines of code.
     • Can review edge cases and add tests.
     • Writing tests and implementing them to satisfy them.
@@ -11,14 +11,14 @@
     • Refactor the code and review suggested changes for clarity.
     • Don't tell it your passwords.
     • Generated code may be copyrighted so check the sources.
-    • If allowed, document Copilot use in comments or README and ensure you understand the code. 
-    • Use small, specific prompts for targeted suggestions.
+    • If allowed, be sure to document how you used Copilot in comments or a README file and make sure that you can understand the code. 
+    • Use small, specific prompts to get targeted suggestions.
 
 ## Some things about AI
 
-    • It is used by 80% of developers but there is massive distrust. 
-    • Most devs need to learn how to do prompt engineering which is getting AI to do what you want.
-    • Some of the code nowadays is read by AI. 
+    • It is used by 80% of developers but good use of it is highly dependant on massive levels of distrust so it   is vital to have developer who can program. 
+    • All devs need to learn how to do prompt engineering which is getting AI to do what you want.
+    • Some reading of code is done by AI nowadays. 
 
 ## AI and Web Development
 

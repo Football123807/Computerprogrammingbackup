@@ -4,7 +4,7 @@ Programs have bugs. It is impossible to demonstrate that even the very simplest 
 
 What is a Bug?
 
-A bug is a mistake in a program that causes it to behave unexpectedly or incorrectly. Bugs can arise from a variety of sources, including misunderstandings of the problem domain, incorrect assumptions, and simple human error.  
+A mistake in a program that causes it to behave unexpectedly or incorrectly. It can arise from a variety of sources, including misunderstandings of the problem domain, incorrect assumptions, and simple human error.  
 
 They can lead to a range of issues, from minor glitches to major system failures. 
 
@@ -21,7 +21,7 @@ Logic errors neatly break down into two possibilities:
 There are two ways in which bugs can show itselves:
 
     • The program appears to run correctly but produces incorrect results in some situations. 
-    • The program fails(crashes) in some situations. 
+    •  Or it fails(crashes) in some situations. 
 
 
 Some error conditions are more likely than others. 

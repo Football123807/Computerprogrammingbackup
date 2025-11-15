@@ -4,8 +4,6 @@
 
 Why Python? 
 
- 
-
 •It is a high-level interpreted, general-purpose programming language.  
 
 •Good for rapid-development where experimentation is key.  
@@ -72,9 +70,7 @@ The length of a string is limited by memory so a large memory will mean that is 
 
  
 
-There can be two types of error in programming: 
-
- 
+There can be two types of error in programming:  
 
 •Syntax error which is when the program does not follow the rules of the language. 
 •Logic error which is when the program runs but does not do what is intended.  
