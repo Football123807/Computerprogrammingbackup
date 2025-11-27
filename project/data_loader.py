@@ -1,4 +1,5 @@
 def load_file(filename):
+    
     try:
         with open(filename, 'r') as file:
             lines= file.readlines()

@@ -42,11 +42,14 @@ def main_menu(data):
                 print(f"Goals per game: {gpg:.2f}")
                 print(f"Assists per game: {apg:.2f}") 
                 print(f"Goals + Assists per game: {gapg:.2f}")
+        
         elif choice == '2':
             add_player(data)
+        
         elif choice == '3':
             print("Exiting the program.")
             break
+        
         elif choice == '4':
             if not data:
                 print("No player data available.")
@@ -54,6 +57,7 @@ def main_menu(data):
                 top_scorer=max(data, key=lambda p: p['goals'] / p['matches'])
                 gpg= top_scorer['goals'] / top_scorer['matches']
                 print(f"Top Scorer: {top_scorer['name']} with {gpg:.2f} goals per game.")
+        
         elif choice == '5':
             if not data:
                 print("No player data available.")
@@ -61,6 +65,7 @@ def main_menu(data):
                 top_assister=max(data, key=lambda p: p['assists'] / p['matches'])
                 apg= top_assister['assists'] / top_assister['matches']
                 print(f"Top Assister: {top_assister['name']} with {apg:.2f} assists per game.")
+        
         else:
             print("Invalid choice. Please select a valid option.")    
 
