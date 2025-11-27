@@ -1,4 +1,4 @@
 Ronaldo, 25, 5, 25 
 Haaland, 20, 1, 25
 Son, 14, 3, 25
-Messi, 15, 8, 25
+Messi, 20, 8, 25
