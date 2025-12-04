@@ -4,7 +4,7 @@ from menu import main_menu
 
 def main():
     if len(sys.argv)<2:
-        print("Usage:python main.py <filename>")
+        print("python main.py <filename>")
         return
     
     filename = sys.argv[1]
