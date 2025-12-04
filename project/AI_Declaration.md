@@ -1,0 +1,1 @@
+I have used AI throughout my project. Particularly, in main.py and menu.py to help me write the code. 
