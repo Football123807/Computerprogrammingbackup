@@ -16,7 +16,7 @@ def add_player(data):
         assists = int(input("Enter number of assists: ").strip())
         matches = int(input("Enter number of matches: ").strip())
     except ValueError:
-        print("Invalid input. Please enter numeric values for goals, assists, and matches.")
+        print("Invalid input. Please enter integer values for goals, assists, and matches.")
         return
 
     data.append({'name': name, 'goals': goals, 'assists': assists, 'matches': matches})
