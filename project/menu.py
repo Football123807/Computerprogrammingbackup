@@ -1,14 +1,13 @@
 def main_menu(data):
     print("Player stats per game:\n")
     for player in data:
-        gpg =  player['goals'] / player['matches']
-        apg =  player['assists'] / player['matches']
-        gapg = (player['goals'] + player['assists']) / player['matches']
+        goals_per_game =  player['goals'] / player['matches']
+        assists_per_game =  player['assists'] / player['matches']
+        goals_and_assists_per_game = (player['goals'] + player['assists']) / player['matches']
         print(player['name'])
-        print(f"Goals per game: {gpg:.2f}")
-        print(f"Assists per game: {apg:.2f}") 
-        print(f"Goals + Assists per game: {gapg:.2f}")
-
+        print(f"Goals per game: {goals_per_game:.2f}")
+        print(f"Assists per game: {assists_per_game:.2f}") 
+        print(f"Goals + Assists per game: {goals_and_assists_per_game:.2f}")
 def add_player(data):
     name = input("Enter player name: ").strip()
     try:
@@ -35,13 +34,13 @@ def main_menu(data):
         if choice == '1':
             print("Player stats per game:\n")
             for player in data:
-                gpg =  player['goals'] / player['matches']
-                apg =  player['assists'] / player['matches']
-                gapg = (player['goals'] + player['assists']) / player['matches']
+                goals_per_game =  player['goals'] / player['matches']
+                assists_per_game =  player['assists'] / player['matches']
+                goals_and_assists_per_game = (player['goals'] + player['assists']) / player['matches']
                 print(player['name'])
-                print(f"Goals per game: {gpg:.2f}")
-                print(f"Assists per game: {apg:.2f}") 
-                print(f"Goals + Assists per game: {gapg:.2f}")
+                print(f"Goals per game: {goals_per_game:.2f}")
+                print(f"Assists per game: {assists_per_game:.2f}") 
+                print(f"Goals + Assists per game: {goals_and_assists_per_game:.2f}")
         
         elif choice == '2':
             add_player(data)
@@ -55,16 +54,16 @@ def main_menu(data):
                 print("No player data available.")
             else:
                 top_scorer=max(data, key=lambda p: p['goals'] / p['matches'])
-                gpg= top_scorer['goals'] / top_scorer['matches']
-                print(f"Top Scorer: {top_scorer['name']} with {gpg:.2f} goals per game.")
+                goals_per_game= top_scorer['goals'] / top_scorer['matches']
+                print(f"Top Scorer: {top_scorer['name']} with {goals_per_game:.2f} goals per game.")
         
         elif choice == '5':
             if not data:
                 print("No player data available.")
             else:
                 top_assister=max(data, key=lambda p: p['assists'] / p['matches'])
-                apg= top_assister['assists'] / top_assister['matches']
-                print(f"Top Assister: {top_assister['name']} with {apg:.2f} assists per game.")
+                assists_per_game= top_assister['assists'] / top_assister['matches']
+                print(f"Top Assister: {top_assister['name']} with {assists_per_game:.2f} assists per game.")
         
         else:
             print("Invalid choice. Please select a valid option.")    

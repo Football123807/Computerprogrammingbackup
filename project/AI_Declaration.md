@@ -1,1 +1,1 @@
-I have used AI throughout my project. Particularly, in main.py and menu.py to help me write the code. 
+I have used AI, particularly Copilot suggestions to complete the last two lines of code in main.py and some lines of code in menu.py ( such as lines 56 and 64 ) and a bit of ChatGPT version 5.1 throughout my project to give me some feedback on my code such as for example, to help identify and indentation error in a menu option and it explained that top_scorer= max line and top_assister = max line wasn't inside the correct elif block.
